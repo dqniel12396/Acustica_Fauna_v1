@@ -1,0 +1,23 @@
+FASE FUTURA: Muestreo espacial ecoacústico
+
+Basado en el artículo “A workflow to optimize spatial sampling in ecoacoustic studies”.
+
+Objetivo:
+Agregar a AcusticaFauna un Asistente de diseño de muestreo espacial.
+
+Aprendizaje principal:
+No basta con analizar más audios o poner más grabadoras. La representatividad depende mucho de la lógica espacial del muestreo.
+
+Ideas para implementar:
+- Importar puntos de grabadoras en CSV/GeoJSON.
+- Usar Sentinel-2 o raster ambiental.
+- Calcular proxies de paisaje: NDVI, MNDWI, vegetación/agua/cobertura.
+- Crear segmentación tipo watershed/basins/halfbasins.
+- Recomendar puntos de grabación representativos.
+- Validar cobertura espacial y sesgo de muestreo.
+- Crear metadatos de campaña estilo UDAS.
+- Comparar zonas, horarios y bandas de frecuencia.
+- Reportar si faltan hábitats o zonas poco representadas.
+
+Importante:
+Esto no reemplaza el detector de especies. Es una etapa posterior para planear campañas ecoacústicas completas.
